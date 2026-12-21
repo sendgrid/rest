@@ -1,6 +1,7 @@
 package rest
 
 import (
+	"context"
 	"errors"
 	"fmt"
 	"io/ioutil"
@@ -12,8 +13,6 @@ import (
 	"strings"
 	"testing"
 	"time"
-
-	"golang.org/x/net/context"
 )
 
 func TestBuildURL(t *testing.T) {
@@ -310,7 +309,7 @@ func TestRestError(t *testing.T) {
 }
 
 func TestRepoFiles(t *testing.T) {
-	files := []string{".env_sample", ".gitignore", ".github/workflows/test.yml", "CHANGELOG.md",
+	files := []string{".env_sample", ".gitignore", ".github/workflows/test-and-deploy.yml", "CHANGELOG.md",
 		"CODE_OF_CONDUCT.md", "CONTRIBUTING.md",
 		"LICENSE", "PULL_REQUEST_TEMPLATE.md", "README.md",
 		"TROUBLESHOOTING.md", "USAGE.md"}
